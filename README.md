@@ -53,11 +53,11 @@ public class SoftwareEngineer
 
 ---
 
-### 📊 GitHub Analytics
+#### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LornsAlskhily&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Lorns GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LornsAlskhily&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LornsAlskhily&theme=tokyonight" alt="Lorns GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LornsAlskhily&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -86,8 +86,5 @@ public class SoftwareEngineer
   </a>
   <a href="mailto:lorns.alskhily@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/962781110352" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
